@@ -1,0 +1,8 @@
+var a = 1;
+var b;
+print a;   // expect: 1
+print b;   // expect: nil
+a = b = 3;
+print a + b; // expect: 6
+print 7 / 2; // expect: 3.5
+print "a" == "a"; // expect: true

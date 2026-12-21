@@ -1,0 +1,3 @@
+class A < A {}
+// error: [line 1] Error at 'A': A class can't inherit from itself.
+// exit: 65

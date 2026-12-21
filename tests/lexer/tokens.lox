@@ -1,0 +1,11 @@
+// command: tokenize
+(){} "hi" 42 and foo
+// expect: LEFT_PAREN ( null
+// expect: RIGHT_PAREN ) null
+// expect: LEFT_BRACE { null
+// expect: RIGHT_BRACE } null
+// expect: STRING "hi" hi
+// expect: NUMBER 42 42.0
+// expect: AND and null
+// expect: IDENTIFIER foo null
+// expect: EOF  null

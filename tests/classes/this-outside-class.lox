@@ -1,0 +1,3 @@
+print this;
+// error: [line 1] Error at 'this': Can't use 'this' outside of a class.
+// exit: 65

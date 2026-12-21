@@ -1,0 +1,11 @@
+class Point {
+  init(x, y) { this.x = x; this.y = y; }
+  sum() { return this.x + this.y; }
+}
+var p = Point(3, 4);
+print p.sum(); // expect: 7
+print p;       // expect: Point instance
+print Point;   // expect: Point
+var m = p.sum;
+p.x = 10;
+print m();     // expect: 14

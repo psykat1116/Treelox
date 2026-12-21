@@ -1,0 +1,4 @@
+class A { method() { return "A"; } }
+class B < A { method() { return "B then " + super.method(); } }
+class C < B {}
+print C().method(); // expect: B then A

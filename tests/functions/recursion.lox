@@ -1,0 +1,4 @@
+fun fib(n) { if (n < 2) return n; return fib(n - 1) + fib(n - 2); }
+print fib(15); // expect: 610
+print fib;     // expect: <fn fib>
+print clock() > 0; // expect: true

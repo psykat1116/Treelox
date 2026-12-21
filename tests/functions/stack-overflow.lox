@@ -1,0 +1,5 @@
+fun r() { r(); }
+r();
+// error: Stack overflow.
+// error: [line 1]
+// exit: 70

@@ -1,0 +1,7 @@
+var a = "global";
+{
+  fun show() { print a; }
+  show(); // expect: global
+  var a = "block";
+  show(); // expect: global
+}

@@ -1,0 +1,5 @@
+// command: tokenize
+// error: [line 6] Error: Unterminated string.
+// expect: EOF  null
+// exit: 65
+"abc

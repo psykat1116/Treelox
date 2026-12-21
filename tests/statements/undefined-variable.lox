@@ -1,0 +1,4 @@
+print missing;
+// error: Undefined variable 'missing'.
+// error: [line 1]
+// exit: 70

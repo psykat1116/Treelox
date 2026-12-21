@@ -1,0 +1,4 @@
+// command: parse
+(1 + 2
+// error: [line 5] Error at end: Expect ')' after expression.
+// exit: 65

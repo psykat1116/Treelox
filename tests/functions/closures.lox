@@ -1,0 +1,8 @@
+fun makeCounter() {
+  var count = 0;
+  fun inc() { count = count + 1; return count; }
+  return inc;
+}
+var counter = makeCounter();
+counter();
+print counter(); // expect: 2

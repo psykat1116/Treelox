@@ -1,0 +1,5 @@
+// command: tokenize
+@
+// error: [line 2] Error: Unexpected character: @
+// expect: EOF  null
+// exit: 65

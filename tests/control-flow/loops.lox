@@ -1,0 +1,12 @@
+var s = 0;
+for (var i = 0; i < 5; i = i + 1) {
+  if (i == 2) s = s + 10;
+  else if (i == 3) s = s + 100;
+  else s = s + i;
+}
+print s; // expect: 115
+var n = 3;
+while (n > 0) n = n - 1;
+print n; // expect: 0
+print nil or "default"; // expect: default
+print false and 1;      // expect: false

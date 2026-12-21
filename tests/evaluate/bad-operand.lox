@@ -1,0 +1,5 @@
+// command: evaluate
+-"hi"
+// error: Operand must be a number.
+// error: [line 2]
+// exit: 70

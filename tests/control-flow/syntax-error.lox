@@ -1,0 +1,3 @@
+if (true print 1;
+// error: [line 1] Error at 'print': Expect ')' after if condition.
+// exit: 65

@@ -1,0 +1,3 @@
+// command: evaluate
+"foo" + "bar"
+// expect: foobar
